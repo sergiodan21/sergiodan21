@@ -15,7 +15,7 @@
   <a href="www.linkedin.com/in/sergio-daniel-medina-pinto-0584711a5" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:tu.correo@ejemplo.com">
+  <a href="mailto:sergiodan21@hotmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
