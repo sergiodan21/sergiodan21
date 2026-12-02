@@ -12,7 +12,7 @@
 
 <!-- Contact Badges -->
 <div align="center">
-  <a href="https://linkedin.com/in/TU_LINKEDIN" target="_blank">
+  <a href="www.linkedin.com/in/sergio-daniel-medina-pinto-0584711a5" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:tu.correo@ejemplo.com">
