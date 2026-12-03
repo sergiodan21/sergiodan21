@@ -10,54 +10,32 @@
 
 <br/>
 
-<!-- Contact Badges -->
+<!-- Contact & Live Views Badges -->
 <div align="center">
-  <a href="www.linkedin.com/in/sergio-daniel-medina-pinto-0584711a5" target="_blank">
+  <a href="https://www.linkedin.com/in/sergio-daniel-medina-pinto-0584711a5" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:sergiodan21@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=sergiodan21&label=PROFILE%20VIEWS&color=1E3A8A&style=for-the-badge" alt="Profile views" />
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 💻 `sergio.py`
 
-**Software & Data Engineer** focused on building scalable web applications, resilient **ETL/ELT data pipelines**, and **AI-driven automation workflows**. I bridge the gap between clean backend architecture, data processing, and modern user interfaces—taking systems from initial design through production deployment and monitoring.
-
-- 🌍 Based in **Bogotá, Colombia** (EST/COT timezone — seamless overlap with U.S. & global remote teams).
-- ⚡ Pragmatic builder focused on clean architecture, reliability, and shipping software that solves real operational bottlenecks.
-
----
-
-### 🚀 What I Do
-
-| Area | Focus & Capabilities |
-| :--- | :--- |
-| **Full-Stack Engineering** | End-to-end web platforms, REST APIs, authentication, relational modeling, and responsive UIs using **TypeScript, Next.js, React, Python, and Django**. |
-| **Data Engineering (ETL / ELT)** | Designing automated extraction, transformation, and loading pipelines, data synchronization, deduplication, and analytics-ready database schemas (**PostgreSQL, MySQL, Python**). |
-| **AI Workflows & Automation** | Building production LLM/AI pipelines, webhook-driven orchestrations, third-party API integrations, and resilient background jobs. |
-| **Cloud & Architecture** | Deploying and maintaining production environments, CI/CD workflows, cloud storage (S3/R2), and enterprise-grade system documentation. |
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,django,postgres,mysql,prisma,tailwind,cloudflare,vercel,git" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/ETL%20%2F%20ELT-0F172A?style=flat-square&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20Workflows-1E3A8A?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20APIs%20%7C%20Webhooks-2563EB?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-0F172A?style=flat-square&logo=githubactions&logoColor=white" />
-</div>
-
-<!-- Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=100&section=footer" width="100%" />
-</div>
+```python
+class SergioMedina:
+    def __init__(self):
+        self.location = "Bogotá, Colombia (EST/COT)"
+        self.languages = ["Spanish (Native)", "English (B2)"]
+        self.roles = [
+            "Full-Stack Software Engineer",
+            "Data Engineer (ETL / ELT)",
+            "AI Workflows & Process Automation"
+        ]
+        self.mission = (
+            "Turning complex operational bottlenecks and high-volume data into "
+            "scalable web platforms, resilient pipelines, and automated systems."
+        )
