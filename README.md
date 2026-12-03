@@ -78,7 +78,26 @@ graph LR
 
 <div align="center">
   <img src="https://img.shields.io/badge/ETL%20%2F%20ELT-0F172A?style=flat-square&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat-square" />
   <img src="https://img.shields.io/badge/Polars%20%7C%20Pandas-1E3A8A?style=flat-square&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/AI%20Workflows-2563EB?style=flat-square&logo=openai&logoColor=white" />
-  <img src="
+  <img src="https://img.shields.io/badge/REST%20APIs%20%7C%20Webhooks-0F172A?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/CI%2FCD-1E3A8A?style=flat-square&logo=githubactions&logoColor=white" />
+</div>
+
+---
+
+### 🐍 Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sergiodan21/sergiodan21/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sergiodan21/sergiodan21/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/sergiodan21/sergiodan21/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
+<!-- Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=100&section=footer" width="100%" />
+</div>
